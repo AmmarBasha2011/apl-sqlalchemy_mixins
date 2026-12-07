@@ -1,0 +1,20 @@
+{
+  "name": "sqlalchemy_mixins",
+  "package": "sqlalchemy-mixins",
+  "version": "1.0.0",
+  "title": "مكتبة sqlalchemy_mixins — مكتبة sqlalchemy_mixins للغة APL للغة APL",
+  "description": "مكتبة sqlalchemy_mixins للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_mixins.",
+  "entry": "sqlalchemy_mixins_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sqlalchemy-mixins"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sqlalchemy_mixins"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_mixins"
+}
